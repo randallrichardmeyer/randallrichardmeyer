@@ -4,7 +4,7 @@
 
 I lead teams and build platforms in Java and Spring Boot, React, Kubernetes and AWS. Most recently I was Lead Java Engineer at Lumen Technologies and Lead Platform Engineer at Cardinal Health, where I built Network Manager, the platform all of the company's network traffic ran through, on HIPAA-regulated systems.
 
-In 2026 I've been building and running my own products, solo, from idea to launch. That code lives in private repositories, so the activity graph above is the best view of it. Everything below is live.
+In 2026 I've been building and running my own products, solo, from idea to launch. That code lives in private repositories, so the activity graph below is the best view of it. Everything below is live.
 
 ## Built in 2026
 
